@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>memes</title>
+</head>
+<body>
+    <div style="text-align: center;">
+    <h1>Memes</h1> 
+    </div>
+    <!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>รูปภาพเด้งชนขอบจอเต็มหน้าจอ</title>
+    <style>
+        /* ตั้งค่าให้หน้าจอเต็ม 100% และไม่มีแถบเลื่อน */
+        body {
+            margin: 0;
+            padding: 0;
+            width: 100vw;
+            height: 100vh;
+            background-color: #ffffff; /* พื้นหลังสีเข้มช่วยให้เห็นรูปชัดขึ้น */
+            overflow: hidden; /* ซ่อนแถบเลื่อนไม่ให้หน้าจอขยับ */
+            position: relative;
+        }
+
+        /* ตั้งค่ารูปภาพและการเคลื่อนไหว */
+        .bounce-screen {
+            width: 550px; /* ปรับขนาดความกว้างของรูปภาพตรงนี้ */
+            height: auto;
+            position: absolute;
+            /* ผสมแอนิเมชันแกน X และ Y เข้าด้วยกันเพื่อให้วิ่งเฉียง */
+            animation: moveX 5s linear infinite alternate, 
+                       moveY 3.8s linear infinite alternate;
+        }
+
+        /* แอนิเมชันการเคลื่อนที่แนวนอน (ซ้าย-ขวา) */
+        @keyframes moveX {
+            0% { 
+                left: 0; 
+            }
+            100% { 
+                /* เลื่อนไปขวาสุด โดยหักลบความกว้างของรูปออก (150px) */
+                left: calc(100vw - 150px); 
+            }
+        }
+
+        /* แอนิเมชันการเคลื่อนที่แนวตั้ง (บน-ล่าง) */
+        @keyframes moveY {
+            0% { 
+                top: 0; 
+            }
+            100% { 
+                /* เลื่อนไปล่างสุด โดยหักลบความสูงโดยประมาณของรูปออก */
+                top: calc(150vh - 500px); 
+            }
+        }
+    </style>
+</head>
+<body>
+    <div style="text-align: center;">
+        <img src="a.jpg" alt="รูปภาพเด้งชนขอบจอ" class="bounce-screen">
+    </div>
+<div style="text-align: center;">
+    <a href="../test.html">กลับไปหน้าแรก</a>
+</div>
+</body>
+</html>
